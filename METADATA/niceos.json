@@ -1,0 +1,129 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-net-http:perl-net-http:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Compress::Raw::Zlib)",
+      "perl(Config)",
+      "perl(Data::Dumper)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Spec)",
+      "perl(Getopt::Long)",
+      "perl(IO::Select)",
+      "perl(IO::Socket::INET)",
+      "perl(IO::Socket::IP)",
+      "perl(IO::Socket::SSL) >= 2.012",
+      "perl(IO::Uncompress::Gunzip)",
+      "perl(Socket)",
+      "perl(Symbol)",
+      "perl(Test::More)",
+      "perl(URI)",
+      "perl(base)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Conflicts": [
+      "perl-libwww-perl < 6"
+    ],
+    "Requires": [
+      "perl(Compress::Raw::Zlib)",
+      "perl(IO::Socket::IP)",
+      "perl(IO::Socket::SSL) >= 2.012",
+      "perl(IO::Uncompress::Gunzip)",
+      "perl(Symbol)",
+      "perl(URI)",
+      "perl-Net-HTTP = 6.24-1",
+      "perl-Test-Harness"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Net-HTTP@6.24-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e5b1295861a0610bd8e69dbcccdceb6bc6d4f2c6c7c33ca720ff5fdd99422d3e",
+  "metadata_format": 2,
+  "package_dir": "perl-Net-HTTP",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Net-HTTP.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Net-HTTP-6.24.tar.gz",
+        "gost12": "ffd952258e4b08c7d3d9ad064600b9ebfbfd9bcfedf02467ae9d20788bbbe1dc",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Net-HTTP-6.24.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/Net-HTTP-6.24.tar.gz",
+        "sha256": "290ed9a97b05c7935b048e6d2a356035871fca98ad72c01c5961726adf85c83c",
+        "size": 43714,
+        "token": "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/Net-HTTP-6.24.tar.gz",
+        "wanted": "Net-HTTP-6.24.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.24-1",
+    "gost12": "7b5f3cea7bea053662a1a74ff020799aea17682be4621b517d8ac0140bb3490b",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Net-HTTP",
+    "preprocessed_sha256": "4952f4e58cabc5fac48b3552369fb34c3c2fe3f8dd70360cc3ea030acbcf20c8",
+    "release": "1",
+    "sha256": "19329941b109dc5d1feeca257d9faebf76d6b35ecdb9bf6ec603599229f153e1",
+    "summary": "Low-level HTTP connection (client)",
+    "url": "https://metacpan.org/release/Net-HTTP",
+    "version": "6.24"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

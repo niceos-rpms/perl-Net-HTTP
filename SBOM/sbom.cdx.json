@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Net-HTTP"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Net-HTTP",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Net-HTTP"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.24-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "19329941b109dc5d1feeca257d9faebf76d6b35ecdb9bf6ec603599229f153e1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e5b1295861a0610bd8e69dbcccdceb6bc6d4f2c6c7c33ca720ff5fdd99422d3e"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Net-HTTP@6.24-1",
+      "type": "library",
+      "version": "6.24-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "290ed9a97b05c7935b048e6d2a356035871fca98ad72c01c5961726adf85c83c"
+        }
+      ],
+      "name": "Net-HTTP-6.24.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/Net-HTTP-6.24.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Net-HTTP-6.24.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Net-HTTP"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Net-HTTP",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Net-HTTP"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.24-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "19329941b109dc5d1feeca257d9faebf76d6b35ecdb9bf6ec603599229f153e1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e5b1295861a0610bd8e69dbcccdceb6bc6d4f2c6c7c33ca720ff5fdd99422d3e"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Net-HTTP@6.24-1",
+      "type": "library",
+      "version": "6.24-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
